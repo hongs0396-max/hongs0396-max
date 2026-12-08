@@ -28,7 +28,17 @@ KCC AI 시스템반도체 설계 과정(2026.07 ~ 2027.02)에서 RTL·검증·FP
 |---|---|---|
 | [fifo-uvm](https://github.com/hongs0396-max/fifo-uvm) | 기존 Verilog TB의 자기참조 판정을 독립 큐 기준 모델로 바꾼 FIFO UVM 환경. pass 829 / fail 0, 이전에 검증되지 않던 플래그 검사 632건 확보 | SystemVerilog, UVM, VCS |
 
----|---|---|
+### 🔌 FPGA · 버스 인터페이스
+
+| 저장소 | 내용 | 툴 |
+|---|---|---|
+| [axi_spi_master_slave](https://github.com/hongs0396-max/axi_spi_master_slave) | MicroBlaze에서 C 코드로 제어하는 AXI4-Lite SPI Master IP와, 수신 프레임을 FND에 표시하는 SPI Slave. 시뮬레이션 자동 판정 전 항목 PASS, Basys3 보드 동작 확인 | Verilog, Vivado, MicroBlaze |
+
+### 🚗 임베디드
+
+| 저장소 | 내용 | 툴 |
+|---|---|---|
+| [stm32_rc_car](https://github.com/hongs0396-max/stm32_rc_car) | 스마트폰 앱으로 조종하는 블루투스 RC카. UART 인터럽트 → FreeRTOS Queue → 모터 상태 머신 구조 (2인 팀 중 수동 주행 차 담당) | C, STM32, FreeRTOS |
 
 ---
 
@@ -52,5 +62,7 @@ University (Aug 2026). Currently in the KCC AI System Semiconductor Design progr
 | Custom IC / layout | [parasitic-rc-estimator](https://github.com/hongs0396-max/parasitic-rc-estimator) | Python tool re-checking a pre- vs. post-layout delay outlier with a parasitic RC estimate |
 | RTL / accelerator | [vit-systolic-array](https://github.com/hongs0396-max/vit-systolic-array) | 8×8 output-stationary systolic array for ViT Q×Kᵀ (my part of a 3-person project) |
 | Verification | [fifo-uvm](https://github.com/hongs0396-max/fifo-uvm) | UVM environment for a FIFO with an independent queue reference model; 829 pass / 0 fail |
+| FPGA / bus interface | [axi_spi_master_slave](https://github.com/hongs0396-max/axi_spi_master_slave) | AXI4-Lite SPI master IP driven from MicroBlaze C code, and an SPI slave that shows frames on the 7-segment display; tested on Basys3 |
+| Embedded | [stm32_rc_car](https://github.com/hongs0396-max/stm32_rc_car) | Bluetooth RC car: UART interrupt → FreeRTOS queues → motor state machine (my car of a 2-person project) |
 
 </details>
